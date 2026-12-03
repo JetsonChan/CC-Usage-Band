@@ -134,6 +134,10 @@ export USAGE_BAND_ICONS=unicode   # auto（默认）· nerd · unicode · ascii
 
 ## 开发
 
+[![Validates](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/JetsonChan--CC-Usage-Band--usage-band-validates.svg)](https://mods.aidojo.si/mods/JetsonChan--CC-Usage-Band--usage-band/)
+
+徽章显示目录对其所扫描版本的静态验证结果。
+
 ```
 .
 ├── .claude-plugin/marketplace.json   # cc-usage-band 插件市场
