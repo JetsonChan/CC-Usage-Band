@@ -8,6 +8,8 @@
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-2.1.287%2B-d97757?style=flat-square)](https://claude.com/claude-code)
 [![Type: mod](https://img.shields.io/badge/type-mod-6f7be0?style=flat-square)](https://claude.com/blog/claude-code-mods)
 ![Surfaces](https://img.shields.io/badge/surfaces-terminal%20%7C%20desktop-5cc4d6?style=flat-square)
+[![Plugin version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FJetsonChan%2FCC-Usage-Band%2Fmain%2Fusage-band%2F.claude-plugin%2Fplugin.json&query=%24.version&label=plugin&color=2ea44f&style=flat-square)](./usage-band/.claude-plugin/plugin.json)
+[![Listed on statuslin.es](https://img.shields.io/badge/listed%20on-statuslin.es-c96442?style=flat-square)](https://statuslin.es/mods/usage-band)
 
 [English](./README.md) · 简体中文
 
