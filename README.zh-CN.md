@@ -10,6 +10,7 @@
 ![Surfaces](https://img.shields.io/badge/surfaces-terminal%20%7C%20desktop-5cc4d6?style=flat-square)
 [![Plugin version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FJetsonChan%2FCC-Usage-Band%2Fmain%2Fusage-band%2F.claude-plugin%2Fplugin.json&query=%24.version&label=plugin&color=2ea44f&style=flat-square)](./usage-band/.claude-plugin/plugin.json)
 [![Listed on statuslin.es](https://img.shields.io/badge/listed%20on-statuslin.es-c96442?style=flat-square)](https://statuslin.es/mods/usage-band)
+[![Validates](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/JetsonChan--CC-Usage-Band--usage-band-validates.svg)](https://mods.aidojo.si/mods/JetsonChan--CC-Usage-Band--usage-band/)
 
 [English](./README.md) · 简体中文
 
@@ -133,10 +134,6 @@ export USAGE_BAND_ICONS=unicode   # auto（默认）· nerd · unicode · ascii
 它不读写文件、不运行程序、不联网，也不会把任何数据发送到任何地方。整个模组只有一个文件：[`usage-band/hooks/register.tsx`](./usage-band/hooks/register.tsx)。
 
 ## 开发
-
-[![Validates](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/JetsonChan--CC-Usage-Band--usage-band-validates.svg)](https://mods.aidojo.si/mods/JetsonChan--CC-Usage-Band--usage-band/)
-
-徽章显示目录对其所扫描版本的静态验证结果。
 
 ```
 .
