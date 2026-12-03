@@ -10,6 +10,7 @@
 ![Surfaces](https://img.shields.io/badge/surfaces-terminal%20%7C%20desktop-5cc4d6?style=flat-square)
 [![Plugin version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FJetsonChan%2FCC-Usage-Band%2Fmain%2Fusage-band%2F.claude-plugin%2Fplugin.json&query=%24.version&label=plugin&color=2ea44f&style=flat-square)](./usage-band/.claude-plugin/plugin.json)
 [![Listed on statuslin.es](https://img.shields.io/badge/listed%20on-statuslin.es-c96442?style=flat-square)](https://statuslin.es/mods/usage-band)
+[![Validates](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/JetsonChan--CC-Usage-Band--usage-band-validates.svg)](https://mods.aidojo.si/mods/JetsonChan--CC-Usage-Band--usage-band/)
 
 English · [简体中文](./README.zh-CN.md)
 
@@ -131,10 +132,6 @@ Mods run with the same access as Claude Code itself and are not sandboxed, so he
 It does not read or write files, run processes, call the network or send any data anywhere. The whole mod is one file: [`usage-band/hooks/register.tsx`](./usage-band/hooks/register.tsx).
 
 ## Development
-
-[![Validates](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/JetsonChan--CC-Usage-Band--usage-band-validates.svg)](https://mods.aidojo.si/mods/JetsonChan--CC-Usage-Band--usage-band/)
-
-The badge shows the catalogue’s static validation result for its scanned revision.
 
 ```
 .
