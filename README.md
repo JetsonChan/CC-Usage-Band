@@ -132,6 +132,10 @@ It does not read or write files, run processes, call the network or send any dat
 
 ## Development
 
+[![Validates](https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/badges/JetsonChan--CC-Usage-Band--usage-band-validates.svg)](https://mods.aidojo.si/mods/JetsonChan--CC-Usage-Band--usage-band/)
+
+The badge shows the catalogue’s static validation result for its scanned revision.
+
 ```
 .
 ├── .claude-plugin/marketplace.json   # the cc-usage-band marketplace
